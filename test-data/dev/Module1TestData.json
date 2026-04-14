@@ -1,0 +1,23 @@
+{
+    "Module1TestData": {
+        "customer": {
+            "nameInput": "Jack Dev",
+            "addressInput": "Main Street 2",
+            "cityInput": "London",
+            "stateInput": "GB",
+            "zipCodeInput": "96000",
+            "cardTypeSelect": "visa",
+            "creditCardNumber": "522221111111",
+            "creditCardMonth": "10",
+            "creditCardYear": "2030",
+            "nameOnCard": "Jack Dev"
+        },
+        "flight": {
+            "fromDestination": "San Diego",
+            "toDestination": "New York"
+        },
+        "messages": {
+            "confirmationHeaderMsg": "Thank you for your purchase today!"
+        }
+    }
+}

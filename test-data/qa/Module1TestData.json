@@ -1,0 +1,23 @@
+{
+    "Module1TestData": {
+        "customer": {
+            "nameInput": "John Doe",
+            "addressInput": "Main Street 1",
+            "cityInput": "Prague",
+            "stateInput": "CZ",
+            "zipCodeInput": "11000",
+            "cardTypeSelect": "American Express",
+            "creditCardNumber": "41111111111",
+            "creditCardMonth": "12",
+            "creditCardYear": "2026",
+            "nameOnCard": "John Doe"
+        },
+        "flight": {
+            "fromDestination": "Boston",
+            "toDestination": "London"
+        },
+        "messages": {
+            "confirmationHeaderMsg": "Thank you for your purchase today!"
+        }        
+    }
+}
